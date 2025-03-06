@@ -1,0 +1,12 @@
+// src/components/SearchBar/SearchBar.scss
+.search-bar-container {
+  padding: 16px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+// 在 Homepage.scss 中添加
+.ant-divider {
+  margin: 16px 0;
+}
